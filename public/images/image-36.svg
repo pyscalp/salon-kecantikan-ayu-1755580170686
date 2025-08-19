@@ -1,0 +1,8 @@
+<!-- public/images/gallery1.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" rx="10" fill="#FCE7F3"/>
+<circle cx="200" cy="120" r="60" fill="#F43F5E"/>
+<path d="M100 250C100 190 150 160 200 160C250 160 300 190 300 250L270 280H130L100 250Z" fill="#EC4899"/>
+<path d="M160 100C160 100 180 80 200 80C220 80 240 100 240 100L220 120H180L160 100Z" fill="#C026D3"/>
+<text x="200" y="290" font-family="Arial" font-size="20" fill="#6B7280" text-anchor="middle">Wajah</text>
+</svg>

@@ -1,0 +1,8 @@
+<!-- public/images/gallery6.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" rx="10" fill="#FDA4AF"/>
+<path d="M100 100L300 100L300 250L100 250L100 100Z" fill="#F43F5E"/>
+<circle cx="200" cy="175" r="50" fill="#EC4899"/>
+<path d="M150 150C150 150 170 130 200 130C230 130 250 150 250 150L230 170H170L150 150Z" fill="#C026D3"/>
+<text x="200" y="290" font-family="Arial" font-size="20" fill="#6B7280" text-anchor="middle">Body</text>
+</svg>

@@ -1,0 +1,9 @@
+<!-- public/images/gallery5.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" rx="10" fill="#FECDD6"/>
+<rect x="50" y="50" width="300" height="200" rx="10" fill="#EC4899"/>
+<circle cx="100" cy="100" r="20" fill="#F43F5E"/>
+<circle cx="300" cy="200" r="20" fill="#C026D3"/>
+<path d="M150 150L250 150L250 200L150 200L150 150Z" fill="#FDF2F8"/>
+<text x="200" y="290" font-family="Arial" font-size="20" fill="#6B7280" text-anchor="middle">Suasana</text>
+</svg>
